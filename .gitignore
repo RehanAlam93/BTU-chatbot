@@ -1,0 +1,6 @@
+# environment
+webchat_env/
+
+chroma_db/
+.env
+*.txt
