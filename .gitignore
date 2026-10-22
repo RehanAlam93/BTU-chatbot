@@ -3,4 +3,4 @@ webchat_env/
 
 chroma_db/
 .env
-*.txt
+scraped_data.txt
