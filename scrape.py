@@ -2,7 +2,7 @@ from bs4 import BeautifulSoup
 import requests
 
 url = "https://btu.ac.in/"
-print("Scraping website data...")
+print("Scraping website data....")
 
 headers = {
     "User-Agent": (
