@@ -2,7 +2,7 @@ from langchain_community.vectorstores import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-print("Reading data from file...")
+print("Reading data from file....")
 with open("scraped_data.txt", "r", encoding="utf-8") as f:
   raw_text = f.read()
 
