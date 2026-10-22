@@ -19,7 +19,7 @@ st.set_page_config(
 st.title("🤖 Bikaner Technical University RAG Chatbot")
 st.write(
     "This chatbot will answer your questions based on the BTU website and"
-    " scraped data."
+    "scraped data."
 )
 
 # Securely retrieve Groq API Key from environment variables
